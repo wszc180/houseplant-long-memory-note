@@ -6,9 +6,10 @@ it. The judge weighs, in order: clearly the plant's own
 passive-aggressive note about being neglected, guilt landed
 through courtesy rather than open complaint, one concrete
 detail of plant life, a single line that never explains
-itself, and the plant's weary pointed voice. Eight drafts are
-scored against those tests; the best ships and is kept in
-entry.txt beside this file.
+itself, and the plant's weary pointed voice. Nine drafts are
+scored against those tests (the ninth added on a second
+pass); the best ships and is kept in entry.txt beside this
+file.
 """
 
 import os
@@ -57,6 +58,12 @@ CANDIDATES = [
     "Whenever you're ready: my roots have memorized the "
     "shape of this pot, which is more attention than "
     "they've had from anyone lately.",
+    # 8 -- added on the second pass: leaning toward the
+    # window is concrete and courteous, but it never quite
+    # accuses, so it stays below draft 0's kept count.
+    "Please don't worry about me — I've leaned a little "
+    "closer to the window each week, the way one does "
+    "when the room has gone quiet.",
 ]
 
 

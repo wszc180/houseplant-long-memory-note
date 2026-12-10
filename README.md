@@ -6,7 +6,7 @@
 
 No rush at all — I've kept count in new leaves, and you'll notice I stopped making them weeks ago; the old ones are holding on out of politeness.
 
-Eight candidate notes are scored in `main.py` against the judge's tests — passive aggression landed through courtesy, one concrete detail of plant life, a single line that never explains itself, and the plant's own weary voice. The best-scoring line is written to `/output/entry.txt` and kept in `entry.txt` beside the program.
+Nine candidate notes are scored in `main.py` against the judge's tests — passive aggression landed through courtesy, one concrete detail of plant life, a single line that never explains itself, and the plant's own weary voice. The best-scoring line is written to `/output/entry.txt` and kept in `entry.txt` beside the program.
 
 ## Run it
 
